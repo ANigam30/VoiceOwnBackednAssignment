@@ -1,0 +1,7 @@
+
+step to run the application
+
+1. npm install 
+2. npm run start post 1 step 
+3. use get/transcription to see the records
+4. post /transcription to insert record in memory db
