@@ -1,7 +1,35 @@
+# VoiceOwl Backend
 
-step to run the application
+A simple backend API that accepts audio file URLs, mocks transcription, and stores results using Node.js, TypeScript, Express, and an in-memory MongoDB.
 
-1. npm install 
-2. npm run start post 1 step 
-3. use get/transcription to see the records
-4. post /transcription to insert record in memory db
+---
+
+##  Features
+
+- Built with **Node.js + TypeScript**
+- Uses **Express** for the API
+- Stores data using **MongoMemoryServer** (in-memory MongoDB)
+- Organized into **models, services, and routes/controllers**
+- Uses **dotenv** for environment variables
+- Mock download with a simulated delay
+- Returns the inserted data's unique ID
+- Includes basic error handling
+- **Tested with Jest**
+
+---
+
+##  Prerequisites
+
+- Node.js (v14 or higher recommended)
+- npm installed
+
+---
+
+##  Installation & Setup
+
+1. Clone the repository or download the code.
+
+2. Install dependencies:
+
+   ```bash
+   npm install
